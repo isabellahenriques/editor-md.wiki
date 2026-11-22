@@ -20,7 +20,7 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 
 **Tamanho da Sessão:**
-45 minutos de exploração + 15 minutos de relatório
+45 minutos de exploração
 
 **Notas\*:**
 
