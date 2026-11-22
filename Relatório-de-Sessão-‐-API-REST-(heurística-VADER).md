@@ -2,7 +2,7 @@
 
 Com Júlio de Lima
 
-# Relatório de Sessão
+# Relatório de Sessão - API REST (heurística VADER)
 
 Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
