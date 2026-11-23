@@ -1,10 +1,4 @@
-**Modelagem, Documentação e Execução de Testes**
-
-Com Júlio de Lima
-
 # Relatório de Sessão - API REST (heurística VADER)
-
-Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 | **Data e Hora do Início** | **Nome do Testador** | **Módulo** |
 | --- | --- | --- |
@@ -52,17 +46,12 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 ---
 
-Material extraído do curso Modelagem, Documentação e Execução de Testes
-com Júlio de Lima. Saiba mais em www.juliodelima.com.br.
+
+***
 
 
-**Modelagem, Documentação e Execução de Testes**
+# Relatório de Sessão - Interface web (heurística CRUD)
 
-Com Júlio de Lima
-
-# Relatório de Sessão
-
-Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 | **Data e Hora do Início** | **Nome do Testador** | **Módulo** |
 | --- | --- | --- |
@@ -100,8 +89,4 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 - A interface deve oferecer uma ação para excluir documentos? Se sim, qual deve ser o fluxo de confirmação antes da exclusão?
 
----
-
-Material extraído do curso Modelagem, Documentação e Execução de Testes
-com Júlio de Lima. Saiba mais em www.juliodelima.com.br.
 
