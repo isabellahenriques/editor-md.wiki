@@ -54,3 +54,54 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 Material extraído do curso Modelagem, Documentação e Execução de Testes
 com Júlio de Lima. Saiba mais em www.juliodelima.com.br.
+
+
+**Modelagem, Documentação e Execução de Testes**
+
+Com Júlio de Lima
+
+# Relatório de Sessão
+
+Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
+
+| **Data e Hora do Início** | **Nome do Testador** | **Módulo** |
+| --- | --- | --- |
+| 23 de novembro de 2026 | Isabella | Interface web (heurística CRUD) |
+
+**Test Charter:**
+
+*Explore* a interface web em `http://localhost:3000` (lista, editor, comentários e banner de rascunho)
+
+*Com* a heurística CRUD (Create, Read, Update, Delete)
+
+*Para descobrir* se criar, ler, atualizar e excluir documento, comentário e rascunho funcionam como a interface anuncia
+
+**Tamanho da Sessão:**
+45 minutos de exploração + 15 minutos de relatório
+
+**Notas\*:**
+
+- (I) Pela interface, criei e salvei um documento, atualizei seu conteúdo e recarreguei a página; o documento e o conteúdo atualizado permaneceram disponíveis.
+
+- (I) Pela interface, adicionei um comentário e uma resposta; também resolvi e reabri o comentário. As alterações foram exibidas no painel após as ações.
+
+- (I) Digitei um rascunho, confirmei a exibição do banner, descartei-o e recarreguei a página; o banner continuou oculto.
+
+- (R) A lista de documentos permite abri-los, mas não oferece ação de exclusão. O teste confirmou a ausência do controle no front-end; o DEF-002 permanece aberto.
+
+*(\*) Podem ser (I)nformações ou (R)iscos.*
+
+**Defeitos:**
+
+- DEF-002 — A interface não oferece ação para excluir documentos (Aberto)
+
+
+**Perguntas:**
+
+- A interface deve oferecer uma ação para excluir documentos? Se sim, qual deve ser o fluxo de confirmação antes da exclusão?
+
+---
+
+Material extraído do curso Modelagem, Documentação e Execução de Testes
+com Júlio de Lima. Saiba mais em www.juliodelima.com.br.
+
